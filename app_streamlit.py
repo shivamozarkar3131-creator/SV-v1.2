@@ -82,8 +82,7 @@ tab = st.sidebar.radio("📌 Navigation", ["Home", "Watchlist"])
 if "watchlist" not in st.session_state:
     loaded = load_watchlist()
     st.session_state.watchlist = loaded if loaded else [
-        "TATAMOTORS.NS", "IDFCFIRSTB.NS", "WIPRO.NS", "NBCC.NS",
-        "ZENSARTECH.NS", "EPL.NS", "BERGEPAINT.NS", "RECLTD.NS", "AARON.NS"
+        "TATAMOTORS.NS", "IDFCFIRSTB.NS", "WIPRO.NS"
     ]
 
 with st.sidebar.expander("📋 Manage Watchlist", expanded=True):
