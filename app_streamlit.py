@@ -82,7 +82,7 @@ tab = st.sidebar.radio("📌 Navigation", ["Home", "Watchlist"])
 if "watchlist" not in st.session_state:
     loaded = load_watchlist()
     st.session_state.watchlist = loaded if loaded else [
-        "TATAMOTORS.NS", "IDFCFIRSTB.NS", "WIPRO.NS"
+        "TATAMOTORS.NS", "IDFCFIRSTB.NS", "WIPRO.NS", "LODHA.NS", "VBL.NS", "ATHERENERG.NS", "TATASTEEL.NS"
     ]
 
 with st.sidebar.expander("📋 Manage Watchlist", expanded=True):
@@ -111,15 +111,15 @@ with st.sidebar.expander("📋 Manage Watchlist", expanded=True):
 # --------------------------
 with st.sidebar.expander("⚙️ Analysis Options", expanded=False):
     symbol_input = st.text_input("Stock Symbol for Home", "RELIANCE.NS")
-    period = st.selectbox("Period", ["1mo", "3mo", "6mo", "1y", "2y"])
-    interval = st.selectbox("Interval", ["5m", "15m", "30m", "1h", "2h", "1d"])
+    period = st.selectbox("Period", ["3mo", "1mo", "6mo", "1y", "2y"])
+    interval = st.selectbox("Interval", ["1h", "15m", "30m", "5m", "2h", "1d"])
     distance = st.number_input("SR Distance", 1, 50, 5, 1)
     tolerance = st.number_input("SR Tolerance", 0.001, 0.05, 0.01, 0.001)
 
 with st.sidebar.expander("📊 Indicators", expanded=False):
     show_rsi = st.checkbox("Show RSI Chart", value=True)
     show_macd = st.checkbox("Show MACD Chart", value=True)
-    enable_volume_filter = st.checkbox("Enable Volume Confirmation", value=True)
+    enable_volume_filter = st.checkbox("Enable Volume Confirmation", value=false)
 
 with st.sidebar.expander("🔔 Alerts", expanded=False):
     enable_sound_alert = st.checkbox("Sound Alerts")
