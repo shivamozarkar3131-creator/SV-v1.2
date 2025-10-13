@@ -119,7 +119,7 @@ with st.sidebar.expander("⚙️ Analysis Options", expanded=False):
 with st.sidebar.expander("📊 Indicators", expanded=False):
     show_rsi = st.checkbox("Show RSI Chart", value=True)
     show_macd = st.checkbox("Show MACD Chart", value=True)
-    enable_volume_filter = st.checkbox("Enable Volume Confirmation", value=false)
+    enable_volume_filter = st.checkbox("Enable Volume Confirmation", value=False)
 
 with st.sidebar.expander("🔔 Alerts", expanded=False):
     enable_sound_alert = st.checkbox("Sound Alerts")
